@@ -54,12 +54,12 @@ Offset (Hex)|Size|Description
 02823|4|Pokke points
 02827|4|Yukumo points
 0282B|1|Unknown
-062EE|36|[Equipment](MHX-Equipment-Structure) box slot 1
+062EE|36|[Equipment](MHXX-Equipment-Structure) box slot 1
 ...|...|...
-17C0A|36|[Equipment](MHX-Equipment-Structure) box slot 2000
-17C2E|36|[Palico equipment](MHX-Equipment-Structure) box slot 1
+17C0A|36|[Equipment](MHXX-Equipment-Structure) box slot 2000
+17C2E|36|[Palico equipment](MHXX-Equipment-Structure) box slot 1
 ...|...|...
-208AA|36|[Palico equipment](MHX-Equipment-Structure) box slot 1000
+208AA|36|[Palico equipment](MHXX-Equipment-Structure) box slot 1000
 208CE|7101|Unknown
 2248B|4|Play time
 2248F|5816|Unknown
