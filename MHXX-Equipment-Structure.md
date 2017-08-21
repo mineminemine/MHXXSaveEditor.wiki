@@ -2,7 +2,7 @@
 
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|1 |Equipment Type and Level ( they are packed in 12 bits, 7 bits = level, 5 bits = eqp type)
+0000|1 |Equipment [Type and Level](#equipment-type--level)
 0002|2 |Equipment ID
 0004|2 |Unknown
 0006|2 |Decoration 1
@@ -14,7 +14,7 @@ Offset (Hex)|Size|Description
 
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|1 |Equipment Type and Level ( they are packed in 12 bits, 7 bits = level, 5 bits = eqp type)
+0000|1 |Equipment [Type and Level](#equipment-type--level)
 0002|2 |Equipment ID
 0004|2 |Unknown
 0006|2 |Decoration 1
@@ -46,7 +46,7 @@ Offset (Hex)|Size|Description
 
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|1 |Equipment Type and Level ( they are packed in 12 bits, 7 bits = level, 5 bits = eqp type)
+0000|1 |Equipment [Type and Level](#equipment-type--level)
 0002|2 |Equipment ID
 0004|2 |Unknown
 0006|2 |Decoration 1
@@ -58,7 +58,7 @@ Offset (Hex)|Size|Description
 
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|1 |Equipment Type and Level ( they are packed in 12 bits, 7 bits = level, 5 bits = eqp type)
+0000|1 |Equipment [Type and Level](#equipment-type--level)
 0002|2 |Equipment ID
 0004|2 |Unknown
 0006|2 |Decoration 1
@@ -80,3 +80,7 @@ Offset (Hex)|Size|Description
 0000|2 |Equipment Type (May also contain level, but unlikely for Palico equipment, thus level can be ignored)
 0002|2 |Equipment ID
 0003|33|Unknown
+
+## Equipment Type & Level
+
+Equipment type and level is packed together in 1 byte however only 12 bits are actually used. 7 bits = level, 5 bits = eqp type.
