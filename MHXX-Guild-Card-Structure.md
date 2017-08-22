@@ -34,10 +34,10 @@ Offset (Hex)|Size|Description
 08F4|30|Arena Weapon Usage (15 Weapons, 2 bytes each)
 0912|2|Unknown
 0914|4|Play Time
-0918|162|[Hunting Log](#Hunting Log) 1
+0918|160|[Hunting Log](#Hunting Log) 1
 ...|...|...
-0ECA|162|[Hunting Log](#Hunting Log) 10
-0F6C|??|Unknown
+0EB8|160|[Hunting Log](#Hunting Log) 10
+0F58|??|Unknown
 
 ## Palico
 
