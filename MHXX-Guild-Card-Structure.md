@@ -27,14 +27,7 @@ Offset (Hex)|Size|Description
 0188|580|[Prowler](#palico)
 03CC|580|First [Palico](#palico)
 0610|580|Second [Palico](#palico)
-0854|6|Unknown
-07DA|2|Total completed Village quests
-07DC|2|Total completed Low Hub quests
-07DE|2|Total completed High Hubs quests
-07E0|2|Total completed Special Permits quests
-07E2|2|Total completed Arena quests
-07E4|2|Total Street Pass tags
-07E6|66|Unknown
+0854|92|Unknown
 08B0|8|Guild Card ID
 08B8|30|Village Weapons Usage (15 Weapons, 2 bytes each)
 08D6|30|Hub Weapon Usage (15 Weapons, 2 bytes each)
