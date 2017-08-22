@@ -27,7 +27,7 @@ Offset (Hex)|Size|Description
 0002C|2|Hunter art 1
 0002E|2|Hunter art 2
 00030|2|Hunter art 3
-00032|20E|Unknown
+00032|526|Unknown
 00240|1|Weapon type
 00241|1|Voice
 00242|1|Eye color
@@ -84,7 +84,7 @@ Offset (Hex)|Size|Description
 ...|...|...
 2A4C2|324|[Palico](#palico) 60
 2A606|641975|Unknown
-C71BD|??|[Player Guild Card](MHXX-Guild-Card-Structure)
+C71BD|4984?|[Player Guild Card](MHXX-Guild-Card-Structure)
 11D629|60|Shout out 1
 ...|...|...
 11E12D|60|Shout out 48
