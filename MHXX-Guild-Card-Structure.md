@@ -24,7 +24,7 @@ Offset (Hex)|Size|Description
 0040|4|Features color
 0044|4|Clothing color
 0048|320|Unknown
-0188|548|[Prowler](#palico)
+0188|580|[Prowler](#palico)
 03CC|580|First [Palico](#palico)
 0610|580|Second [Palico](#palico)
 0854|6|Unknown
