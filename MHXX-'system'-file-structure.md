@@ -47,7 +47,7 @@ Offset (Hex)|Size|Description
 017CF|4156|Unknown
 0280B|4|HR points
 0280F|4|Funds
-2813|4|Unknown
+02813|4|Unknown
 02817|4|Academy points
 0281B|4|Bherna points
 0281F|4|Kokoto points
@@ -83,7 +83,8 @@ Offset (Hex)|Size|Description
 23BB6|324|[Palico](#palico) 1
 ...|...|...
 2A4C2|324|[Palico](#palico) 60
-2A606|319|Unknown
+2A606|641975|Unknown
+C71BD|??|[Player Guild Card](MHXX-Guild-Card-Structure)
 11D629|60|Shout out 1
 ...|...|...
 11E12D|60|Shout out 48
