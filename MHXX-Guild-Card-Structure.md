@@ -73,7 +73,8 @@ Offset (Hex)|Size|Description
 
 Offset (Hex)|Size|Description
 ------------|----|-----------
-00|8|Unknown
+00|6|Unknown
+06|2|Time taken to complete ?
 08|32|Title of the quest
 28|28|Unknown (Time? Rare Reward? Size Record?)
 44|22|Unknown (First Character) (UTF-16 Name @00)
