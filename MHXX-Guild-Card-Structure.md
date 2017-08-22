@@ -29,15 +29,15 @@ Offset (Hex)|Size|Description
 0610|580|Second [Palico](#palico)
 0854|92|Unknown
 08B0|8|Guild Card ID
-08BA|2|Unknown
-0B8C|30|Village Weapons Usage (15 Weapons, 2 bytes each)
-0BAA|30|Hub Weapon Usage (15 Weapons, 2 bytes each)
-0BC8|30|Arena Weapon Usage (15 Weapons, 2 bytes each)
-0BE6|4|Play Time
-0BEA|160|[Hunting Log](#hunting-log) 1
+08B8|2|Unknown
+08BA|30|Village Weapons Usage (15 Weapons, 2 bytes each)
+08D8|30|Hub Weapon Usage (15 Weapons, 2 bytes each)
+08F6|30|Arena Weapon Usage (15 Weapons, 2 bytes each)
+0914|4|Play Time
+0918|160|[Hunting Log](#hunting-log) 1
 ...|...|...
-118A|160|[Hunting Log](#hunting-log) 10
-122A|??|Unknown
+0EB8|160|[Hunting Log](#hunting-log) 10
+0F58|??|Unknown
 
 ## Palico
 
