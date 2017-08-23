@@ -43,8 +43,8 @@ Offset (Hex)|Size|Description
 00268|4|Features color
 0026C|4|Clothing color
 00270|4|Unknown
-00278|5463|[Item](#items) box slots 1-2300 (actual size is 5462.5, 19bits for each item)
-017CF|4156|Unknown
+00278|5,463|[Item](#items) box slots 1-2300 (actual size is 5462.5, 19bits for each item)
+017CF|4,156|Unknown
 0280B|4|HR points
 0280F|4|Funds
 02813|4|Unknown
@@ -53,7 +53,10 @@ Offset (Hex)|Size|Description
 0281F|4|Kokoto points
 02823|4|Pokke points
 02827|4|Yukumo points
-0282B|1|Unknown
+0282B|13,947|Unknown
+05EA6|274|Monster Hunts (Kills)
+05FB8|274|Monster Hunts (Captures)
+060CA|224|Unknown
 062EE|36|[Equipment](MHXX-Equipment-Structure) box slot 1
 ...|...|...
 17C0A|36|[Equipment](MHXX-Equipment-Structure) box slot 2000
@@ -62,7 +65,7 @@ Offset (Hex)|Size|Description
 208AA|36|[Palico equipment](MHXX-Equipment-Structure) box slot 1000
 208CE|7101|Unknown
 2248B|4|Play time
-2248F|5816|Unknown
+2248F|5,816|Unknown
 23B47|1|Weapon type
 23B48|1|Voice
 23B49|1|Eye color
@@ -83,8 +86,8 @@ Offset (Hex)|Size|Description
 23BB6|324|[Palico](#palico) 1
 ...|...|...
 2A4C2|324|[Palico](#palico) 60
-2A606|641975|Unknown
-C71BD|4984?|[Player Guild Card](MHXX-Guild-Card-Structure)
+2A606|641,975|Unknown
+C71BD|4,984?|[Player Guild Card](MHXX-Guild-Card-Structure)
 11D629|60|Shout out 1
 ...|...|...
 11E12D|60|Shout out 48
