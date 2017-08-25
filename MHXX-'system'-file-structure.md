@@ -80,9 +80,9 @@ Offset (Hex)|Size|Description
 23B6B|4|Hair color
 23B6F|4|Features color
 23B73|4|Clothing color
-23B77|7|Unknown
-23B7E|32|Name
-23BB0|6|Unknown
+23B77|6|Unknown
+23B7D|32|Name
+23B9D|25|Unknown
 23BB6|324|[Palico](#palico) 1
 ...|...|...
 2A4C2|324|[Palico](#palico) 60
