@@ -45,7 +45,7 @@ Offset (Hex)|Size|Description
 0918|160|[Hunting Log](#hunting-log) 1
 ...|...|...
 0EB8|160|[Hunting Log](#hunting-log) 10
-0F58|716|Unknown
+0F58|716|Monster Hunts ?
 1224|342|Arena Quest best time data (4 bytes per entry, 5 entries per quest, 10 quests)
 137A|??|Unknown
 
