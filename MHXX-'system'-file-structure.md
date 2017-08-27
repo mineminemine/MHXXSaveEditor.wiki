@@ -56,8 +56,7 @@ Offset (Hex)|Size|Description
 0282B|13,947|Unknown
 05EA6|274|Monster Hunts (Kills)
 05FB8|274|Monster Hunts (Captures)
-060CA|284|Monster Sizes/Crown Sizes (4 bytes per monster)
-061E6|264|Unknown
+060CA|548|Monster Sizes/Crown Sizes (4 bytes per monster)
 062EE|36|[Equipment](MHXX-Equipment-Structure) box slot 1
 ...|...|...
 17C0A|36|[Equipment](MHXX-Equipment-Structure) box slot 2000
