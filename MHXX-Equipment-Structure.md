@@ -48,7 +48,7 @@ Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|1 |Equipment [Type and Level](#equipment-type--level)
 0002|2 |Equipment ID
-0004|2 |Unknown
+0004|2 |Transmogrify Equipment ID
 0006|2 |Decoration 1
 0008|2 |Decoration 2
 000A|2 |Decoration 3
@@ -79,7 +79,8 @@ Offset (Hex)|Size|Description
 ------------|----|-----------
 0000|2 |Equipment Type (May also contain level, but unlikely for Palico equipment, thus level can be ignored)
 0002|2 |Equipment ID
-0003|33|Unknown
+0004|2 |Transmogrify Equipment ID
+0006|31|Unknown
 
 ## Equipment Type & Level
 
