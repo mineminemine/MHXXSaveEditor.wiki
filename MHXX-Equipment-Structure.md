@@ -84,4 +84,4 @@ Offset (Hex)|Size|Description
 
 ## Equipment Type & Level
 
-Equipment type and level is packed together in 1 byte however only 12 bits are actually used. 7 bits = level, 5 bits = eqp type.
+Equipment type and level is packed together in 2 bytes however only 12 bits are actually used. 7 bits = level, 5 bits = eqp type.
