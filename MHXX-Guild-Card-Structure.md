@@ -2,8 +2,8 @@
 
 Offset (Hex)|Size|Description
 ------------|----|-----------
-0000|12|Name (UTF-16) ??
-000C|12|Unknown
+0000|12|Name (UTF-16) (if fullwidth forms or mixed forms)
+000C|12|Name extend (UTF-16) (if Halfwidth only)
 0018|1|Weapon type
 0019|1|Voice
 001A|1|Eye color
